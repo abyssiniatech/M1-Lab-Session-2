@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\Qiyas-M1-Lab-Session-2\Tmscore1\bin\Debug\net10.0\Tmscore1.exe
+C:\Users\user\Desktop\Qiyas-M1-Lab-Session-2\Tmscore1\bin\Debug\net10.0\Tmscore1.deps.json
+C:\Users\user\Desktop\Qiyas-M1-Lab-Session-2\Tmscore1\bin\Debug\net10.0\Tmscore1.runtimeconfig.json
+C:\Users\user\Desktop\Qiyas-M1-Lab-Session-2\Tmscore1\bin\Debug\net10.0\Tmscore1.dll
+C:\Users\user\Desktop\Qiyas-M1-Lab-Session-2\Tmscore1\bin\Debug\net10.0\Tmscore1.pdb
+C:\Users\user\Desktop\Qiyas-M1-Lab-Session-2\Tmscore1\obj\Debug\net10.0\Tmscore1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\Qiyas-M1-Lab-Session-2\Tmscore1\obj\Debug\net10.0\Tmscore1.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\Qiyas-M1-Lab-Session-2\Tmscore1\obj\Debug\net10.0\Tmscore1.AssemblyInfo.cs
+C:\Users\user\Desktop\Qiyas-M1-Lab-Session-2\Tmscore1\obj\Debug\net10.0\Tmscore1.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\Qiyas-M1-Lab-Session-2\Tmscore1\obj\Debug\net10.0\Tmscore1.dll
+C:\Users\user\Desktop\Qiyas-M1-Lab-Session-2\Tmscore1\obj\Debug\net10.0\refint\Tmscore1.dll
+C:\Users\user\Desktop\Qiyas-M1-Lab-Session-2\Tmscore1\obj\Debug\net10.0\Tmscore1.pdb
+C:\Users\user\Desktop\Qiyas-M1-Lab-Session-2\Tmscore1\obj\Debug\net10.0\Tmscore1.genruntimeconfig.cache
+C:\Users\user\Desktop\Qiyas-M1-Lab-Session-2\Tmscore1\obj\Debug\net10.0\ref\Tmscore1.dll
